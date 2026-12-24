@@ -239,7 +239,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
     .detail-container { flex-direction: row; }
     #map { flex: 1; min-width: 200px; }
     #vehicles-panel {
-      flex-shrink: 0; width: min(320px, 38%);
+      flex-shrink: 0; width: min(420px, 38%);
       max-height: none; border-left: 1px solid #e0e0e0;
     }
     .line-title { font-size: 14px; }
@@ -782,7 +782,7 @@ function renderVehicleList() {
 
 function startAuto() {
   stopAuto();
-  timer = setInterval(refreshVehicles, 10000);
+  timer = setInterval(refreshVehicles, 5000);
 }
 function stopAuto() {
   if (timer) { clearInterval(timer); timer = null; }
